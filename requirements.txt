@@ -1,0 +1,7 @@
+# No hay dependencias externas requeridas
+# Python 3.7+ incluye todo lo necesario:
+# - tkinter (interfaz gráfica)
+# - sqlite3 (base de datos)
+
+# Opcional: Para crear ejecutable
+pyinstaller>=5.0
